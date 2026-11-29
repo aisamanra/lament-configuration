@@ -61,7 +61,7 @@ class Config(View):
             + c.app.config.app_path
             + "/u/"
             + self.username
-            + "/l?name=${document.title}&url=${document.URL}`);})();"
+            + "/l?name=${encodeURIComponent(document.title)}&url=${encodeURIComponent(document.URL)}`);})();"
         )
 
     def message(self) -> Optional[str]:
